@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi mensaje para ti</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(to right, #ffdde1, #ee9ca7);
+      font-family: 'Georgia', serif;
+    }
+    .carta {
+      background: #fff;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+      max-width: 600px;
+      text-align: center;
+      line-height: 1.8;
+      font-size: 18px;
+      position: relative;
+    }
+    .carta::before {
+      content: "💌";
+      font-size: 40px;
+      position: absolute;
+      top: -20px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #ff85a1;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+    a:hover {
+      background: #ff5c8a;
+    }
+  </style>
+</head>
+<body>
+  <div class="carta">
+    <p>Me dí cuenta que tú eres mi luna llena<br>
+    En su máximo esplendor y majestuosidad<br>
+    O quizás no, tú eres más especial,<br>
+    Ni siquiera atardeceres, ni las olas del mar,<br>
+    Ni el cielo o las estrellas se te pueden comparar....</p>
+
+    <p>Y es inevitable que deje de pensar<br>
+    En ti, y en tus ojos tan profundos<br>
+    Cuando hablo de belleza natural<br>
+    Ni estando juntas las siete maravillas<br>
+    del mundo, se te van a asemejar<br>
+    A esa tu mirada tan fenomenal...</p>
+
+    <p>Eres mi luna llena<br>
+    Pero irradias mucha más luz<br>
+    Es que iluminas mi mundo y por eso la luna está celosa,<br>
+    porque no es igual que tú....</p>
+
+    <a href="index.html">🌸 Volver</a>
+  </div>
+</body>
+</html>
